@@ -12,10 +12,10 @@ Use #Areas tag. Accesible regions are listed below:
 - [[Core]]
 -  ???
 ##### Shortcut areas
-- pipeworks but worse
-- waste disposal
-- evil metroidvania
-- reefback leviathan
+- [[Tangled Sink]]
+- [[Expulsion Chute]]
+- [[Rotten Duct]]
+- [[Hadal Diver]]
 - ?
 ### Vault Navigation
 probably use [tags](Tags):

@@ -11,7 +11,7 @@ aliases:
 **The Mass** is a big pile of sentient biomass. It is not exactly known where it came from[^1], but it:
 - can consume *and merge with* humans and other creatures[^2],
 - breaks through any and all (tested) forms of containment, including massive airlocks and solid concrete,
-- came from a different dimention[^3].
+- came from a different dimension[^3].
 
 The Mass can take on a variety of forms from just a creepy liquid to a giant worm-like *thing*.
 

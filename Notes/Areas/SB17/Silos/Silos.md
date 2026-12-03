@@ -7,10 +7,12 @@ tags:
 
 The starting area. Includes several subregions:
 #### [[Deep Storage]]
-#### [Break Room](Silos Break Room)
 #### [[Air Exchange]]
 ![[Air Exchange#POIs]]
 #### [[Shattered Chambers]]
+#### [[Silos Break Room|Break Room]]
 #### [[Interlude: Lockdown]]
+
+
 
 White walls aesthetic idk

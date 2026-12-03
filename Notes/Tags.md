@@ -22,10 +22,16 @@ obsidian already keeps track of all the tags, but this page can be used to decla
 - #Nest
 - #Core
 - **#Areas/Subregions** 
+- **#Areas/Shortcuts**
+- #Tangled_Sink
+- #Expulsion_Chute
+- #Rotten_Duct
+- #Hadal_Diver
 ##### #Locations
 ##### #Entities
-- **#Entities/NPCs**
-- **#Entities/Enemies**
+
+##### **#Entities/NPCs**
+##### **#Entities/Enemies**
 - #Mass
 ##### #Objects 
 - #Objects/Items

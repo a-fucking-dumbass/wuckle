@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Objects/Terminal.md",
+                "file": "Notes/Areas/SB17/Silos/Silos.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": true,
@@ -28,7 +28,55 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Terminal"
+              "title": "Silos"
+            }
+          },
+          {
+            "id": "de45510a9202129f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/Entities/The Mass.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "The Mass"
+            }
+          },
+          {
+            "id": "2cc96b92b3f748a6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/Areas/SB17/Silos/Silos Break Room.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Silos Break Room"
             }
           },
           {
@@ -55,7 +103,8 @@
               "title": "Tags"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "10dc26e3ba357e0d",
@@ -77,7 +126,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Tags.md",
+                "file": "Notes/Areas/SB17/Silos/Silos.md",
                 "mode": "preview",
                 "source": true,
                 "backlinks": true,
@@ -92,7 +141,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Tags"
+              "title": "Silos"
             }
           },
           {
@@ -101,7 +150,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/White Knuckle.md",
+                "file": "Notes/Areas/SB17/Silos/Silos Break Room.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": true,
@@ -116,7 +165,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "White Knuckle"
+              "title": "Silos Break Room"
             }
           }
         ],
@@ -154,7 +203,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:The Mass",
+                "query": "tag:#Areas",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -300,16 +349,19 @@
       "bases:Create new base": false
     }
   },
-  "active": "faad3bf8b40b2832",
+  "active": "de45510a9202129f",
   "lastOpenFiles": [
-    "Notes/Entities/The Mass.md",
-    "Notes/Tags.md",
-    "Notes/Objects/Terminal.md",
     "Notes/Areas/SB17/Silos/Silos.md",
-    "Notes/Areas/SB17/Silos/Deep Storage.md",
-    "Notes/Areas/SB17/Silos/Break Room.md",
-    "Notes/Areas/SB17/Silos/Air Exchange.md",
     "Notes/White Knuckle.md",
+    "Notes/Areas/SB17/Silos/Silos Break Room.md",
+    "Notes/Areas/SB17/Pipeworks",
+    "Notes/Areas/SB17/Silos/Air Exchange.md",
+    "Notes/Areas/SB17/Silos/Break Room.md",
+    "Notes/Tags.md",
+    "Notes/Areas/SB17/Silos/Deep Storage.md",
+    "Notes/Areas/SB17/Silos/Shattered Chambers.md",
+    "Notes/Entities/The Mass.md",
+    "Notes/Objects/Terminal.md",
     "Notes/Entities",
     "Notes/Objects",
     "Notes/Areas/SB17/Silos",
