@@ -1,0 +1,11 @@
+{
+  "spellcheck": false,
+  "livePreview": false,
+  "readableLineLength": false,
+  "promptDelete": false,
+  "newFileLocation": "current",
+  "attachmentFolderPath": "./",
+  "alwaysUpdateLinks": true,
+  "showLineNumber": false,
+  "tabSize": 4
+}
