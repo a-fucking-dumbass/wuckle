@@ -5,6 +5,7 @@ tags:
 aliases:
   - Mass
   - Black Goo
+  - U01
 ---
 
 **The Mass** is a big pile of sentient biomass. It is not exactly known where it came from[^1], but it:
