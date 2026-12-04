@@ -1,7 +1,7 @@
 ---
 tags:
-  - Objects/Notes/art
   - Rotten_Duct
+  - Notes/Art
 ---
 ### Overview
 Crudely drawn map of the first part of [[Rotten Duct]]. Marks the locations of the two keys required to proceed further.

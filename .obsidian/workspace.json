@@ -38,31 +38,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Tags.md",
-                "mode": "source",
-                "source": true,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Tags"
-            }
-          },
-          {
-            "id": "eb960484d1e6a2fe",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Notes/Areas/SB17/Rotten Duct/Note RD_Welcome.md",
+                "file": "Notes/Areas/SB17/Silos/Air Exchange.md",
                 "mode": "preview",
                 "source": true,
                 "backlinks": true,
@@ -77,16 +53,16 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Note RD_Welcome"
+              "title": "Air Exchange"
             }
           },
           {
-            "id": "043eebf1c4e86017",
+            "id": "eb960484d1e6a2fe",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Entities/Rat King.md",
+                "file": "Notes/Areas/SB17/Rotten Duct/Notes/Note RD_Map.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": true,
@@ -101,7 +77,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Rat King"
+              "title": "Note RD_Map"
             }
           },
           {
@@ -115,7 +91,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       },
       {
         "id": "10dc26e3ba357e0d",
@@ -123,7 +99,7 @@
         "dimension": 50,
         "children": [
           {
-            "id": "2d119479ec682318",
+            "id": "14508081a104275b",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -144,54 +120,6 @@
               },
               "icon": "lucide-file",
               "title": "Tags"
-            }
-          },
-          {
-            "id": "14508081a104275b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Notes/White Knuckle.md",
-                "mode": "preview",
-                "source": true,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "White Knuckle"
-            }
-          },
-          {
-            "id": "ff110046a4154dd6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Notes/Areas/SB17/Rotten Duct/Rotten Duct.md",
-                "mode": "preview",
-                "source": true,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Rotten Duct"
             }
           },
           {
@@ -218,8 +146,7 @@
               "title": "Rotten Duct"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -394,32 +321,41 @@
       "bases:Create new base": false
     }
   },
-  "active": "eb960484d1e6a2fe",
+  "active": "88ce724aef9bc693",
   "lastOpenFiles": [
-    "Notes/Areas/SB17/Rotten Duct/Note RD_Welcome.md",
-    "Notes/Areas/SB17/Rotten Duct/Rotten Duct.md",
-    "Notes/Entities/Rat King.md",
-    "Media/In-game/Rotten Duct/Note_RD_Welcome.png",
-    "Notes/Areas/SB17/Rotten Duct/Notes/Note RD_Office_02.md",
     "Notes/Areas/SB17/Rotten Duct/Notes/Note RD_Office_01.md",
-    "Notes/Areas/SB17/Rotten Duct/Notes/Note RD_Map.md",
-    "Notes/Areas/SB17/Rotten Duct/Notes/Pasted image 20261204174629.png",
-    "Media/In-game/Rotten Duct/Note_RD_Map.png",
-    "Media/In-game/Rotten Duct/Note_RD_Off_02.png",
-    "Notes/Tags.md",
-    "Media/In-game/Rotten Duct/RatKing_Hallway.png",
-    "Notes/White Knuckle.md",
-    "2026-12-04.md",
-    "Notes/Objects/Terminal.md",
+    "Notes/Areas/SB17/Rotten Duct/Notes/Note RD_Office_02.md",
+    "Notes/Areas/SB17/Rotten Duct/Notes/Note RD_Welcome.md",
     "Notes/Areas/SB17/Silos/Air Exchange.md",
+    "Notes/Areas/SB17/Silos/Deep Storage.md",
+    "Notes/Areas/SB17/Silos/Notes/Note S_Lockdown.md",
+    "Notes/Areas/SB17/Rotten Duct/Rotten Duct.md",
+    "Notes/Areas/SB17/Rotten Duct/Notes/Note RD_Map.md",
+    "Notes/Tags.md",
+    "Notes/Objects/Terminal.md",
+    "Notes/Areas/SB17/Silos/Shattered Chambers.md",
+    "Notes/White Knuckle.md",
     "Media/In-game/Rotten Duct/Note_RD_Off_01.png",
+    "Media/In-game/Silos/GraffitiArt_Silos_LockdownSecret.png",
+    "Media/In-game/Silos/Note_Silos_Lockdown_Grub.png",
+    "Media/In-game/Silos/Note_TangledSink_SpeciesX.png",
+    "Media/In-game/Silos/Note_Silos_TangledSinkEntrance.png",
+    "Notes/Entities/Rat King.md",
+    "Media/In-game/Rotten Duct/RatKing_Hallway.png",
+    "Media/In-game/Rotten Duct/Note_RD_Welcome.png",
+    "Media/In-game/Silos",
+    "Notes/Areas/SB17/Silos/Notes",
+    "Media/In-game/Rotten Duct/Note_RD_Off_02.png",
+    "Media/In-game/Rotten Duct/Note_RD_Map.png",
+    "Notes/Entities/The Mass.md",
+    "Notes/Areas/SB17/Silos/Silos Break Room.md",
+    "Notes/Areas/SB17/Silos/Silos.md",
+    "Notes/Areas/SB17/Rotten Duct/Notes/Pasted image 20261204174629.png",
+    "2026-12-04.md",
     "Media/In-game/Rotten Duct",
     "Media/In-game/New Folder",
-    "Notes/Entities/The Mass.md",
     "Notes/Areas/SB17/Rotten Duct/Notes",
     "Notes/Areas/SB17/Rotten Duct",
-    "Notes/Areas/SB17/Silos/Silos.md",
-    "Notes/Areas/SB17/Silos/Deep Storage.md",
     "Notes/Areas/SB17/Silos/Break Room.md",
     "Notes/Entities",
     "Notes/Objects",

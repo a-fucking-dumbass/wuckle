@@ -1,7 +1,7 @@
 ---
 tags:
-  - Objects/Notes/text
   - Rotten_Duct
+  - Notes/Text
 ---
 ### Text
 > I'd have respected you more if you told us you didn't care and you were just getting a kick out of running us into the ground for no reason. My only real regret is I'll never get to tell that prick Simon to fuck himself.

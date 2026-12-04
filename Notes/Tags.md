@@ -12,31 +12,67 @@ It would be nice to come up with a good system of tagging stuff. Booru-like tags
 obsidian already keeps track of all the tags, but this page can be used to declare new tags before they are first used or to give context on what certain tags mean.
 
 ### List of tags
-##### #Navigation 
-##### #Areas
-- **#Areas/Regions** 
-- #Silos 
-- #Pipeworks
-- #Habitation
-- #Abyss
-- #Nest
-- #Core
-- **#Areas/Subregions** 
-- **#Areas/Shortcuts**
-- #Tangled_Sink
-- #Expulsion_Chute
-- #Rotten_Duct
-- #Hadal_Diver
-##### #Locations
-##### #Entities
+#### #Navigation 
+#### #Areas
+- ##### SB-17
+	- **#Silos**
+		- #Silos/Air_Exchange 
+		- #Silos/Deep_Storage 
+		- #Silos/Shattered_Chambers 
+		- #Tangled_Sink
+	- **#Pipeworks**
+		- #Pipeworks/Drainage_System 
+		- #Pipeworks/Pipe_Organ 
+		- #Pipeworks/Waste_Heap
+		- #Pipeworks/Arterial_Bypass
+		- #Expulsion_Chute
+	- **#Habitation**
+		- #Habitation/Service_Shaft 
+		- #Habitation/Haunted_Pier 
+		- #Habitation/Delta_Labs 
+		- #Habitation/Lost_Pier
+		- #Rotten_Duct
+- ##### Transit
+	- **#Abyss**
+		- #Abyss/Transit_Scaffolds
+		- #Abyss/Deadmans_Handle
+		- #Abyss/Hanging_Gardens
+		- #Hadal_Diver
+- ##### SB-03
+	- **#Nest**
+		- #Nest/Infested_Labs
+		- #Nest/Hot_Zone
+		- #Nest/Feeding_Trough
+	- **#Core**
+		- #Core/Stress_Test 
+		- #Core/Hardware_Interrupt
+		- #Core/Mass_Production
+		- #Core/Circuit_Break
+- ##### Interludes
+	- #Interlude/Lockdown
+	- #Interlude/Filtration
+	- #Interlude/Ascent
+	- #Interlude/Disposal
+	- #Interlude/Evacuation
+	- #Interlude/Intersection 
+	- #Interlude/Symbiosis
+	- #Interlude/Quarantine
+
+#### Entities
 - **#Entities/NPCs**
 -  **#Entities/Enemies**
 - #Mass
-##### #Objects 
-- #Objects/Items
-- **#Objects/Notes**
-- #Objects/Notes/text - for text messages
-- #Objects/Notes/art - for drawings or otherwise incomprehensible notes
-- **#Objects/Files**
-- #Objects/Files/abc - for text files
-- #Objects/Files/img - for image files
+
+#### Items
+- #Artifact/Major_Artifact
+- #Artifact/Minor_Artifact
+- #Trinket
+
+#### Information Sources
+- #Notes/Text 
+- #Notes/Art
+- #Graffiti/Text
+- #Graffiti/Art
+- #FIles/abc
+- #Files/img
+- #Sound/Announcer
