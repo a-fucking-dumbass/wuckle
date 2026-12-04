@@ -7,5 +7,6 @@
   "attachmentFolderPath": "./",
   "alwaysUpdateLinks": true,
   "showLineNumber": false,
-  "tabSize": 4
+  "tabSize": 4,
+  "strictLineBreaks": true
 }

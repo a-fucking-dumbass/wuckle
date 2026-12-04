@@ -29,9 +29,14 @@ obsidian already keeps track of all the tags, but this page can be used to decla
 - #Hadal_Diver
 ##### #Locations
 ##### #Entities
-
-##### **#Entities/NPCs**
-##### **#Entities/Enemies**
+- **#Entities/NPCs**
+-  **#Entities/Enemies**
 - #Mass
 ##### #Objects 
 - #Objects/Items
+- **#Objects/Notes**
+- #Objects/Notes/text - for text messages
+- #Objects/Notes/art - for drawings or otherwise incomprehensible notes
+- **#Objects/Files**
+- #Objects/Files/abc - for text files
+- #Objects/Files/img - for image files

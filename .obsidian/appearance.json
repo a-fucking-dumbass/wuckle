@@ -1,4 +1,7 @@
 {
   "showRibbon": true,
-  "nativeMenus": false
+  "nativeMenus": false,
+  "enabledCssSnippets": [
+    "S - Embed Adjustments"
+  ]
 }
